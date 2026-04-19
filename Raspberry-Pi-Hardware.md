@@ -23,3 +23,21 @@ pip install adafruit-circuitpython-mcp9808
 ```
 
 Temperature sensor MCP9808 by Adafruit: [https://www.adafruit.com/product/5027](https://www.adafruit.com/product/5027)
+
+Here is a simple script to read values from your temperature sensor:
+
+```
+import time
+import board
+import adafruit_mcp9808
+
+# Initialize I2C bus and sensor
+i2c = board.I2C() 
+mcp = adafruit_mcp9808.MCP9808(i2c)
+
+while True:
+    tempC = mcp.temperature
+    tempF = tempC * 9 / 5 + 32
+    print(f"Temperature: {tempC:.2f} C | {tempF:.2f} F")
+    time.sleep(2)
+```
