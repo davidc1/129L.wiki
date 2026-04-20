@@ -22,6 +22,8 @@ pip install adafruit-blinka
 pip install adafruit-circuitpython-mcp9808
 ```
 
+You can find adafruit packages and example code in their [github repo](https://github.com/adafruit/Adafruit_Blinka).
+
 Temperature sensor MCP9808 by Adafruit: [https://www.adafruit.com/product/5027](https://www.adafruit.com/product/5027)
 
 Here is a simple script to read values from your temperature sensor:
