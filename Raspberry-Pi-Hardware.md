@@ -24,7 +24,9 @@ pip install adafruit-circuitpython-mcp9808
 
 You can find adafruit packages and example code in their [github repo](https://github.com/adafruit/Adafruit_Blinka).
 
-## Temperature sensor MCP9808 by Adafruit: [https://www.adafruit.com/product/5027](https://www.adafruit.com/product/5027)
+## Temperature sensor MCP9808 by Adafruit 
+
+Manufactuer info: [https://www.adafruit.com/product/5027](https://www.adafruit.com/product/5027)
 
 Here is a simple script to read values from your temperature sensor:
 
@@ -45,3 +47,5 @@ while True:
 ```
 
 ## 12Bit ADC+PGA
+
+Links: [documentation](https://blog.adafruit.com/2012/10/26/new-product-ads1015-12-bit-adc-4-channel-with-progrmmable-gain-amplifier/) and [data-sheet](https://cdn-shop.adafruit.com/datasheets/ads1015.pdf)
