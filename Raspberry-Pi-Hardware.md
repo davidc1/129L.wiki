@@ -6,6 +6,8 @@ Documentation for the pinout board on your Raspberry Pi can be found either by t
 
 IC2 description and SDA/SCL pins: [link](https://pinout.xyz/pinout/i2c)
 
+More details: ["A basic guide to I2C"](https://www.ti.com/lit/an/sbaa565/sbaa565.pdf?ts=1776750301405&ref_url=https%253A%252F%252Fduckduckgo.com%252F)
+
 ## Setting up your Pi to interact with external hardware
 
 Before setting up a conda environment: `sudo apt install swig python3-dev gcc`
