@@ -1,5 +1,8 @@
+## Raspberry Pi pinoit
 
 Documentation for the pinout board on your Raspberry Pi can be found either by typing `pinout` in your Raspberry Pi terminal, or at [pinout.xyz](https://pinout.xyz/).
+
+![Raspberry Pi pinout diagram](https://cdn.sparkfun.com/assets/learn_tutorials/1/5/9/5/GPIO.png)
 
 Before setting up a conda environment: `sudo apt install swig python3-dev gcc`
 
