@@ -1,8 +1,12 @@
-## Raspberry Pi pinoit
+## Raspberry Pi pinout
 
 Documentation for the pinout board on your Raspberry Pi can be found either by typing `pinout` in your Raspberry Pi terminal, or at [pinout.xyz](https://pinout.xyz/).
 
 ![Raspberry Pi pinout diagram](https://cdn.sparkfun.com/assets/learn_tutorials/1/5/9/5/GPIO.png)
+
+IC2 description and SDA/SCL pins: [link](https://pinout.xyz/pinout/i2c)
+
+## Setting up your Pi to interact with external hardware
 
 Before setting up a conda environment: `sudo apt install swig python3-dev gcc`
 
