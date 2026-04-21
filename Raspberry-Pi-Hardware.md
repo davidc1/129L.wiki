@@ -15,7 +15,7 @@ Before setting up a conda environment: `sudo apt install swig python3-dev gcc`
 Conda environment for Hardware work:
 
 ```
-conda create -n RPiHW python-3.11
+conda create -n RPiHW python=3.11
 conda activate RPiHW
 conda install scipy
 conda install numpy
