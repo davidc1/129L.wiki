@@ -59,7 +59,7 @@ Links: [documentation](https://blog.adafruit.com/2012/10/26/new-product-ads1015-
 
 To use the ADS1015:
 
-``````
+```
 conda activate RPiHW
 pip install adafruit-circuitpython-ads1x15
 ```
