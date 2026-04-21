@@ -90,3 +90,7 @@ while True:
     print(f"{chan.voltage:>10.3f}")
     time.sleep(1)
 ```
+
+ADS gain configuration:
+
+[github.com/robert-hh/ads1x15](https://github.com/robert-hh/ads1x15)
