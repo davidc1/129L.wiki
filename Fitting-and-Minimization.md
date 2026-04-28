@@ -4,3 +4,4 @@ Fitting tools:
 
 Minimization/Optimization:
 * [Markov-Chain Monte Carlo (wikipedia)](https://en.wikipedia.org/wiki/Markov_chain_Monte_Carlo)
+* [Metropolis-Hastings Algorithm (wikipedia)](https://en.wikipedia.org/wiki/Metropolis%E2%80%93Hastings_algorithm)
