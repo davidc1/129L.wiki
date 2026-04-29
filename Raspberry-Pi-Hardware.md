@@ -81,7 +81,7 @@ i2c = busio.I2C(board.SCL, board.SDA)
 ads = ADS.ADS1015(i2c)
 
 # Define the analog input (Channel 0)
-chan = AnalogIn(ads, ADS.P0)
+chan = AnalogIn(ads, 0)
 
 print(f"{'Voltage (V)':>10}")
 
