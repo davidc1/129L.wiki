@@ -53,3 +53,9 @@ J(w,b) = -\frac{1}{N}\sum^N_{i=1}\left[\ y_i \log(p_i) + (1-y_i)\log(1-p_i) \rig
 Which achieves two things: it punishes wrong predictions that have high confidence ($p_i$) heavily, and rewards correct probabilities, not just correct classification.
 
 <p align="center"><img src="https://github.com/davidc1/129L/blob/main/images/J-regression.png" width="400"></p>
+
+Then, as usual, you minimize by finding the gradient of $J(w,b)$:
+
+```math
+w \rightarrow w - \alpha \div J(w)
+```
