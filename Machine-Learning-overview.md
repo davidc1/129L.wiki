@@ -37,3 +37,17 @@ A classification model that computes $z = w \dot x + b$ and passes the output th
 \sigma(z) = \frac{1}{1+e^{-z}}
 ```
 <p align="center"><img src="https://github.com/davidc1/129L/blob/main/images/sigmoid.png" width="400"></p>
+
+The model outputs
+```math
+P(y=1 | x) = \sigma(w\dotx+b)
+```
+
+And the output is interpreted as: output ~1: class 1. output ~0: class 0.
+
+The function being minimized in logistic regression is the log-loss (aka cross-entropy).
+
+```math
+J(w,b) = -\frac{1}{N}\sum^N_{i=1}\left[\ y_i \log(p_i) + (1-y_i)\log(1-p_i) right]
+```
+Which achieves two things: it punishes wrong predictions that have high confidence ($p_i$) heavily, and rewards correct probabilities, not just correct classification.
