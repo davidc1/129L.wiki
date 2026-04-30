@@ -66,6 +66,8 @@ And one thing that makes this method attractive is that the gradients are rather
 
 ```math
 \frac{dJ}{dw} = \frac{1}{N}X^T(p-y)
+```
+```math
 \frac{dJ}{db} = \frac{1}{N}(p-y)
 ```
 
