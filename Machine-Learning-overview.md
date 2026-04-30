@@ -6,4 +6,4 @@ Useful python packages:
 
 Minimization / gradient descent are key components of Machine Learning packages
 
-As an example, suppose you have a dataset $`x_i`$
+As an example, suppose you have a dataset $`x_i`$, $y_i$ that you want to fit to a straight line.
