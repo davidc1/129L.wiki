@@ -1,8 +1,12 @@
+### Python ML Libraries
+
 Useful python packages:
 
 * [scikit-learn](https://scikit-learn.org/stable/) with lots of [hands-on examples](https://scikit-learn.org/stable/auto_examples/index.html)
 * [pytorch](https://pytorch.org/) (60-minute crash-course [introduction](https://docs.pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html))
 * [tensorflow](https://www.tensorflow.org/) with begginer [tutorial](https://www.tensorflow.org/tutorials/quickstart/beginner)
+
+### Gradient Descent
 
 Minimization / gradient descent are key components of Machine Learning packages
 
@@ -23,3 +27,14 @@ m \rightarrow m - \alpha \frac{dJ}{dm}
 b \rightarrow b - \alpha \frac{dJ}{db} 
 ```
 Where $\alpha$ represents the "learning rate", how quickly you update your parameters.
+
+
+### Logistic Regression
+
+A classification model that computes $z = w \dot x + b$ and passes the output through a sigmoid function:
+
+```math
+\sigma(z) = \frac{1}{1+e^{-z}}
+```
+
+![sigmoid](https://github.com/davidc1/129L/blob/main/images/sigmoid.png)
