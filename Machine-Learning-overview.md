@@ -9,5 +9,17 @@ Minimization / gradient descent are key components of Machine Learning packages
 As an example, suppose you have a dataset $`x_i`$, $y_i$ that you want to fit to a straight line. You can find the best fit slope/intercept by minimizing the error on your guess using gradient descent.
 
 ```math
-J(m,b) = \frac{1}{N}\Sum^N_{i=1}\left(y_i - \left(mx_i+b\right)\right)^2
+J(m,b) = \frac{1}{N}\sum^N_{i=1}\left(y_i - \left(mx_i+b\right)\right)^2
 ```
+
+Where $J(m,b)$ represents your loss function.
+
+Gradient descent updates the values of $m$ and $b$ following the slope of the function $J$:
+
+```math
+m \rightarrow m - \alpha \frac{dJ}{dm} 
+```
+```math
+b \rightarrow b - \alpha \frac{dJ}{db} 
+```
+Where $\alpha$ represents the "learning rate", how quickly you update your parameters.
