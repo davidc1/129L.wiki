@@ -59,3 +59,31 @@ Then, as usual, you minimize by finding the gradient of $J(w,b)$:
 ```math
 w \rightarrow w - \alpha \nabla \cdot J(w)
 ```
+
+What you are doing in this way is finding the 2D line that separates a population of points. 
+
+You can test this out with the example below:
+
+```
+from sklearn.datasets import make_classification
+from sklearn.linear_model import LogisticRegression
+import matplotlib.pyplot as plt
+
+# Simple 2D dataset
+X, y = make_classification(n_features=2, n_redundant=0, n_informative=2,
+                           n_clusters_per_class=1, random_state=42)
+
+model = LogisticRegression()
+model.fit(X, y)
+
+# Plot points
+plt.scatter(X[:,0], X[:,1], c=y)
+
+# Plot decision boundary
+import numpy as np
+x_vals = np.linspace(X[:,0].min(), X[:,0].max(), 100)
+y_vals = -(model.coef_[0][0]*x_vals + model.intercept_[0]) / model.coef_[0][1]
+
+plt.plot(x_vals, y_vals)
+plt.show()
+```
