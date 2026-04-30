@@ -62,6 +62,13 @@ w \rightarrow w - \alpha \nabla \cdot J(w)
 
 What you are doing in this way is finding the 2D line that separates a population of points. 
 
+And one thing that makes this method attractive is that the gradients are rather simple:
+
+```math
+\frac{dJ}{dw} = \frac{1}{N}X^T(p-y)
+\frac{dJ}{db} = \frac{1}{N}(p-y)
+```
+
 You can test this out with the example below:
 
 ```
