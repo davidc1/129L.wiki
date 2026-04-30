@@ -40,7 +40,7 @@ A classification model that computes $z = w \dot x + b$ and passes the output th
 
 The model outputs
 ```math
-P(y=1 | x) = \sigma(w\dotx+b)
+P(y=1 | x) = \sigma(w \dot x+b)
 ```
 
 And the output is interpreted as: output ~1: class 1. output ~0: class 0.
