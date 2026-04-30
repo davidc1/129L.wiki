@@ -36,5 +36,4 @@ A classification model that computes $z = w \dot x + b$ and passes the output th
 ```math
 \sigma(z) = \frac{1}{1+e^{-z}}
 ```
-
-![sigmoid](https://github.com/davidc1/129L/blob/main/images/sigmoid.png)
+<p align="center"><img src="[IMAGE_UR](https://github.com/davidc1/129L/blob/main/images/sigmoid.png)L" width="200"></p>
