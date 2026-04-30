@@ -57,5 +57,5 @@ Which achieves two things: it punishes wrong predictions that have high confiden
 Then, as usual, you minimize by finding the gradient of $J(w,b)$:
 
 ```math
-w \rightarrow w - \alpha \div J(w)
+w \rightarrow w - \alpha \nabla \cdot J(w)
 ```
