@@ -27,7 +27,19 @@ Private functions are a useful concept: these are meant to be functions used int
     def __update(self,x):
         ....
 ```
-The `_` denotes a private function. One underscore 
+The `_` denotes a private function. One underscore doesn't actually make the function truly private (you can still call it externally). Two underscores are a bit more secure, but note that you can still call this function from outside the class with `_ClassName__update()`.
 
 
-A special function, 
+A special function, `__repr__`, allows you to decide how to print information for the object:
+
+```
+    def __repr__(self):
+        return "particle propertyA: ",self.propertyA
+```
+
+And this can be called via `print(OBJECT)`. E.g.
+
+```
+o = A(pA,pB)
+print(o)
+```
