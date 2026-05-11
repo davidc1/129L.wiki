@@ -33,4 +33,11 @@ All of this will be done probabilistically. For the first step, even determining
 
 To implement our simulation, we will make use of the "null-collision" Monte Carlo method. This technique adds to all existing collision methods an additional "null collision" possibility, which artificially increases the cross section and therefore reduces the time-step in the simulation. After each time-step, we will determine probabilitstically which collision mode to implement based on the relative size of their probabilities. The inclusion of the "null collision" hypothesis allows to model the correct fine-grained segmentation of the particle's trajectory minimizing approximations due to the coarse sampling of the particle's trajectory. What follows is a step-by-step description of the implementation.
 
+**Step 1: time-step calculation**
 
+Given an electron with an energy $E$, we need to calculate for how long it will move in one direction before undergoing a collision. This will be done probabilitiscally based on a calculated collision timescale $\tau$ given by the cross section, velocity, and particle density:
+
+```math
+\tau = 2 \times \sigma_{\textrm{tot}} \times v \times n
+```
+Where $\sigma_{\textrm{tot}}$ is the total cross section, $v$ is the velocity of the electron, $n$ the number density of the helium gas.
