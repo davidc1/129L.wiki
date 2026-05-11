@@ -88,6 +88,6 @@ By construction $p_{\textrm{scatter}} + p_{\textrm{ionization}} + p_{\textrm{exc
 Given a random number $R$ drawn in the range (0,1), we simulate the interaction mode as follows:
 
 * $0 < R < p_{\textrm{scatter}} \rightarrow$ simulate an elastic scatter
-* p_{\textrm{scatter}} < R < (p_{\textrm{scatter}} + p_{\textrm{excitation}}) \rightarrow$ simulate an excitation event
-* (p_{\textrm{scatter}} + p_{\textrm{excitation}}) < R < (p_{\textrm{scatter}} + p_{\textrm{excitation}} + p_{\textrm{ionization}}) \rightarrow$ simulate an ionization event
-* (p_{\textrm{scatter}} + p_{\textrm{excitation}} + p_{\textrm{ionization}}) < R < 1 \rightarrow$ simulate a null-collision (do nothing!)
+* $p_{\textrm{scatter}} < R < (p_{\textrm{scatter}} + p_{\textrm{excitation}}) \rightarrow$ simulate an excitation event
+* $(p_{\textrm{scatter}} + p_{\textrm{excitation}}) < R < (p_{\textrm{scatter}} + p_{\textrm{excitation}} + p_{\textrm{ionization}}) \rightarrow$ simulate an ionization event
+* $(p_{\textrm{scatter}} + p_{\textrm{excitation}} + p_{\textrm{ionization}}) < R < 1 \rightarrow$ simulate a null-collision (do nothing!)
