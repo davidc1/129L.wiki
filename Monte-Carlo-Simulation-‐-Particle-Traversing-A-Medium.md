@@ -9,6 +9,6 @@ The fundamental quantity that will serve as input to our calculations is the "cr
 ```
 where $n$ is the number density of particles in the medium we are traversing. The larger the cross section and the larger the density, the smaller the distance we will travel.
 
-We will focus on simulating the propagation of an electron through a gas of helium.
+We will focus on simulating the propagation of an electron through a gas of helium. To do this, we will rely on scattering data from the [LxCat](nl.lxcat.net) database. The figure below shows the full set of interaction modes: elastic scattering
 
-[LxCat](nl.lxcat.net)
+![alt](https://github.com/davidc1/129L/blob/main/images/e-He-xsec-LxCat.png)
