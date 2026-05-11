@@ -22,3 +22,11 @@ We will focus on simulating the propagation of an electron through a gas of heli
 Excitation and ionization events need a minimum energy to occur, which for helium is roughly 20 eV.
 
 ### Monte Carlo Implementation
+
+The basic ingredients of our simulation will require:
+
+1. Updating the electron's position according to our current velocity.
+2. Determining the type of interaction to undergo
+3. Updating the electron's momentum and energy given the interaction that has just occurred.
+
+All of this will be done probabilistically. For the first step, even determining the time interval $\delta t$ to move forward in time by will be a probabilistic process. For how long we will be moving forward before undergoing a collision depends on the cross section $\sigma$ and the helium gas density. The larger $\sigma \times n$ is, the more likely a collision is and therefore the smaller time-step we can propagate our electron before having to simulate a collision.
