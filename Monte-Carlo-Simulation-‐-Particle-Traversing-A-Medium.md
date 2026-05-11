@@ -87,9 +87,17 @@ By construction $p_{\textrm{scatter}} + p_{\textrm{ionization}} + p_{\textrm{exc
 
 Given a random number $R$ drawn in the range (0,1), we simulate the interaction mode as follows:
 
-* $0 < R < p_{\textrm{scatter}} \rightarrow$ simulate an elastic scatter
-* $p_{\textrm{scatter}} < R < (p_{\textrm{scatter}} + p_{\textrm{excitation}}) \rightarrow$ simulate an excitation event
-* $(p_{\textrm{scatter}} + p_{\textrm{excitation}}) < R < (p_{\textrm{scatter}} + p_{\textrm{excitation}} + p_{\textrm{ionization}}) \rightarrow$ simulate an ionization event
-* $(p_{\textrm{scatter}} + p_{\textrm{excitation}} + p_{\textrm{ionization}}) < R < 1 \rightarrow$ simulate a null-collision (do nothing!)
+1. $0 < R < p_{\textrm{scatter}} \rightarrow$ simulate an elastic scatter
+2. $p_{\textrm{scatter}} < R < (p_{\textrm{scatter}} + p_{\textrm{excitation}}) \rightarrow$ simulate an excitation event
+3. $(p_{\textrm{scatter}} + p_{\textrm{excitation}}) < R < (p_{\textrm{scatter}} + p_{\textrm{excitation}} + p_{\textrm{ionization}}) \rightarrow$ simulate an ionization event
+4. $(p_{\textrm{scatter}} + p_{\textrm{excitation}} + p_{\textrm{ionization}}) < R < 1 \rightarrow$ simulate a null-collision (do nothing!)
 
 And we update the simulation based on the chosen interaction.
+
+** Step 4: Electron Updates**
+
+Once we have chosen the interaction mode, we update our simulation accordingly:
+
+1. For a simple scatter event, we only need to update the momentum of the electron. Given that the collision involves hitting an atom of much larger mass ($M_{\textrm{He}} << M_e$, by about 4 orders of magnitude!) the collision resembles hitting a fixed targeet and bouncing back. The electron loses virtually no momentum, and scatters in a different direction. For our simulation, we can approximate  the scattering by updating the electron's direction to a random vector. If you want to take a closer look at what the differential cross section looks like for the scattering angle as a function of different electron energies you can find that on[this](https://nl.lxcat.net/cache/6a015c483c9db/) LxCat database page.
+2. For an excitation interaction, we subtract from the electron's energy the energy level difference of the excitation.
+3. For an ionization interaction, we need to create a new - secondary - electron. We then need to update the energy and momenta of the two electrons. Given the primary electron's original energy ($E_i$), we subtract the ionization energy so that we have $E_f = E_i - 24.6$ eV). Finally, we split the energy between the two electrons randomly by simulating a random number $R$ in the range (0,1) and assigning $R \times E_f$ to the primary and $(1-R) \times E_f$ to the secondary. The primary electron continues along its original trajectory, while the secondary is generated propagating in a random direction.
