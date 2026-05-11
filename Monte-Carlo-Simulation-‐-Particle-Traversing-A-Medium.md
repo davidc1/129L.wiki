@@ -55,7 +55,7 @@ The factor of x2 in the expression for $K$ is meant to increase the overall coll
 
 Once $\tau$ is calculated, we can sample a specific time-step from an exponential distribution with time-constant $\tau$. This quantity, $\delta t$, will be the time-step by which we propagate forward in time.
 
-**Propagation**
+**Step 2: Propagation**
 
 Next, we move the electron forward in time by the time interval $\delta t$. We need to update our position and velocity accordingly:
 
@@ -70,7 +70,7 @@ Where the magnitude of the velocity of the particle is given by the conversion o
 
 Given the kinetic energy of the electron in eV, you can convert to Joules (1 eV = $1.6 \times 10^{-19}$ J) and then get the electron's velocity from $K = 1/2 m_e v^2$, with the mass of the electron $9.8 \times 10^{-28}$ grams (0.511 keV).
 
-**Collision Simulation**
+**Step 3: Collision Simulation**
 
 Simulating the collision is where the null-collision MC method is implemented. After stepping forward the electron, we pick an interaction mode via a random number draw choosing between the possible interaction modes proportionally to their relative probability. Given the term $K = 2 \times \sigma(E)_{\textrm{tot}} \times v$, we compute:
 
@@ -91,3 +91,5 @@ Given a random number $R$ drawn in the range (0,1), we simulate the interaction 
 * $p_{\textrm{scatter}} < R < (p_{\textrm{scatter}} + p_{\textrm{excitation}}) \rightarrow$ simulate an excitation event
 * $(p_{\textrm{scatter}} + p_{\textrm{excitation}}) < R < (p_{\textrm{scatter}} + p_{\textrm{excitation}} + p_{\textrm{ionization}}) \rightarrow$ simulate an ionization event
 * $(p_{\textrm{scatter}} + p_{\textrm{excitation}} + p_{\textrm{ionization}}) < R < 1 \rightarrow$ simulate a null-collision (do nothing!)
+
+And we update the simulation based on the chosen interaction.
