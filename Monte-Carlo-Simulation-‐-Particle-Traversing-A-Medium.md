@@ -30,3 +30,7 @@ The basic ingredients of our simulation will require:
 3. Updating the electron's momentum and energy given the interaction that has just occurred.
 
 All of this will be done probabilistically. For the first step, even determining the time interval $\delta t$ to move forward in time by will be a probabilistic process. For how long we will be moving forward before undergoing a collision depends on the cross section $\sigma$ and the helium gas density. The larger $\sigma \times n$ is, the more likely a collision is and therefore the smaller time-step we can propagate our electron before having to simulate a collision.
+
+To implement our simulation, we will make use of the "null-collision" Monte Carlo method. This technique adds to all existing collision methods an additional "null collision" possibility, which artificially increases the cross section and therefore reduces the time-step in the simulation. After each time-step, we will determine probabilitstically which collision mode to implement based on the relative size of their probabilities. The inclusion of the "null collision" hypothesis allows to model the correct fine-grained segmentation of the particle's trajectory minimizing approximations due to the coarse sampling of the particle's trajectory. What follows is a step-by-step description of the implementation.
+
+
