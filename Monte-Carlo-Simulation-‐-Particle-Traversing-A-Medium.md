@@ -75,12 +75,12 @@ Given the kinetic energy of the electron in eV, you can convert to Joules (1 eV 
 Simulating the collision is where the null-collision MC method is implemented. After stepping forward the electron, we pick an interaction mode via a random number draw choosing between the possible interaction modes proportionally to their relative probability. Given the term $K = 2 \times \sigma(E)_{\textrm{tot}} \times v$, we compute:
 
 ```math
-p_{\textrm{scatter}} = \sigma(E)_{\textrm{scatter} \times v
+p_{\textrm{scatter}} = \sigma(E)_{\textrm{scatter}} \times v
 ```
 ```math
-p_{\textrm{ionization}} = \sigma(E)_{\textrm{ionization} \times v
+p_{\textrm{ionization}} = \sigma(E)_{\textrm{ionization}} \times v
 ```
 ```math
-p_{\textrm{excitation}} = \sigma(E)_{\textrm{excitation} \times v
+p_{\textrm{excitation}} = \sigma(E)_{\textrm{excitation}} \times v
 ```
 By construction $p_{\textrm{scatter}} + p_{\textrm{ionization}} + p_{\textrm{excitation}} < 1$.
