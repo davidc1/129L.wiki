@@ -63,3 +63,5 @@ Next, we move the electron forward in time by the time interval $\delta t$. We n
 ```
 
 Where the magnitude of the velocity of the particle is given by the conversion of its total energy. This conversion can be done classically. For the electron to be relativistic in needs an energy that is a significant fraction of the electron's rest mass of $5 \times 10^{5}$ eV, but the electrons we are dealing with have kinetic energy of $\sim 10^2$ eV at most.
+
+Given the kinetic energy of the electron in eV, you can convert to Joules (1 eV = $1.6\times10^{-19}$J) and then get the electron's velocity from $K = 1/2 m_e v^2$.
