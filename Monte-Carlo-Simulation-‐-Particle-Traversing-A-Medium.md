@@ -53,4 +53,10 @@ The factor of x2 in the expression for $K$ is meant to increase the overall coll
 
 Once $\tau$ is calculated, we can sample a specific time-step from an exponential distribution with time-constant $\tau$. This quantity, $\delta t$, will be the time-step by which we propagate forward in time.
 
-### Propagation and Collision Simulation
+**Propagation and Collision Simulation**
+
+Next, we move the electron forward in time by the time interval $\delta t$. We need to update our position and velocity accordingly:
+
+```\math
+\vec{x}(t+\delta t) = \vec{x}(t) + \vec{v} \times \delta t
+```
