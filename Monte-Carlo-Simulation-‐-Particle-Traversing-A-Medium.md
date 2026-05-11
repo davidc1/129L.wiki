@@ -101,3 +101,16 @@ Once we have chosen the interaction mode, we update our simulation accordingly:
 1. For a simple scatter event, we only need to update the momentum of the electron. Given that the collision involves hitting an atom of much larger mass ($M_{\textrm{He}} << M_e$, by about 4 orders of magnitude!) the collision resembles hitting a fixed targeet and bouncing back. The electron loses virtually no momentum, and scatters in a different direction. For our simulation, we can approximate  the scattering by updating the electron's direction to a random vector. If you want to take a closer look at what the differential cross section looks like for the scattering angle as a function of different electron energies you can find that on [this](https://nl.lxcat.net/cache/6a015c483c9db/) LxCat database page.
 2. For an excitation interaction, we subtract from the electron's energy the energy level difference of the excitation.
 3. For an ionization interaction, we need to create a new - secondary - electron. We then need to update the energy and momenta of the two electrons. Given the primary electron's original energy ($E_i$), we subtract the ionization energy so that we have $E_f = E_i - 24.6$ eV). Finally, we split the energy between the two electrons randomly by simulating a random number $R$ in the range (0,1) and assigning $R \times E_f$ to the primary and $(1-R) \times E_f$ to the secondary. The primary electron continues along its original trajectory, while the secondary is generated propagating in a random direction.
+
+### Particle Class
+
+### Appendix: Random 3D Vector
+
+To generate a random 3D vector you can generate three random numbers drawn from a gaussian of mean 0 and spread 1:
+
+```
+from numpy.random import normal
+r1, r2, r3 = normal(0,1), normal(0,1), normal(0,1)
+mag = (r1**2 + r2**2 + r3**2)
+dir = [r1/mag, r2/mag, r3/mag]
+```
