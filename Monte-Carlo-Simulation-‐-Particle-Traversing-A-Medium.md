@@ -11,4 +11,4 @@ where $n$ is the number density of particles in the medium we are traversing. Th
 
 We will focus on simulating the propagation of an electron through a gas of helium. To do this, we will rely on scattering data from the [LxCat](nl.lxcat.net) database. The figure below shows the full set of interaction modes: elastic scattering
 
-<img src="https://github.com/davidc1/129L/blob/main/images/e-He-xsec-LxCat.png" alt="..." style="width:300px;">
+<img src="https://github.com/davidc1/129L/blob/main/images/e-He-xsec-LxCat.png" alt="..." style="width:50%">
