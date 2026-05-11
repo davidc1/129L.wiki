@@ -9,6 +9,16 @@ The fundamental quantity that will serve as input to our calculations is the "cr
 ```
 where $n$ is the number density of particles in the medium we are traversing. The larger the cross section and the larger the density, the smaller the distance we will travel.
 
-We will focus on simulating the propagation of an electron through a gas of helium. To do this, we will rely on scattering data from the [LxCat](nl.lxcat.net) database. The figure below shows the full set of interaction modes: elastic scattering
+### Electron-Helium Scattering
+
+We will focus on simulating the propagation of an electron through a gas of helium. To do this, we will rely on scattering data from the [LxCat](nl.lxcat.net) database. The figure below shows the full set of interaction modes:
+
+* elastic scattering (1) dominates at lower energies and simply causes electrons to bounce off helium atoms like a billiard ball.
+* ionization (51) causes an initially bound electron to be stripped from the helium atom, leading to two free electrons in the final state.
+* excitation (all other curves) bring the helium atom to an excited state.
 
 <img src="https://github.com/davidc1/129L/blob/main/images/e-He-xsec-LxCat.png" alt="..." style="width:50%">
+
+Excitation and ionization events need a minimum energy to occur, which for helium is roughly 20 eV.
+
+### Monte Carlo Implementation
