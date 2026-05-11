@@ -58,7 +58,9 @@ Once $\tau$ is calculated, we can sample a specific time-step from an exponentia
 Next, we move the electron forward in time by the time interval $\delta t$. We need to update our position and velocity accordingly:
 
 ```math
-\vec{x}(t+\delta t) = \vec{x}(t) + \vec{v} \times \delta t
+\vec{x}(t+\delta t) = \vec{x}(t) + \vec{v} \times \delta t \newline
+```
+```math
 \vec{v}(t+\delta t) = \vec{v}(t) + \vec{a} \times \delta t
 ```
 
