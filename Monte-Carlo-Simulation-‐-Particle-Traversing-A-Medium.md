@@ -38,12 +38,17 @@ To implement our simulation, we will make use of the "null-collision" Monte Carl
 Given an electron with an energy $E$, we need to calculate for how long it will move in one direction before undergoing a collision. This will be done probabilitiscally based on a calculated collision timescale $\tau$ given by the cross section, velocity, and particle density:
 
 ```math
-\tau = 2 \times \sigma_{\textrm{tot}(E)} \times v \times n.
+K = 2 \times \sigma(E)_{\textrm{tot}} \times v
+\frac{1}{\tau} = K \times n.
 ```
 Where $\sigma_{\textrm{tot}}$ is the total cross section, $v$ is the velocity of the electron, $n$ the number density of the helium gas.
 
 The total cross section $\sigma_{\textrm{tot}(E)}$ is given by the sum of all possible interaction modes:
 
 ```math
-\sigma_{\textrm{tot}(E)} = \sigma_{\textrm{scatter}(E)} + \sigma_{\textrm{escitation}(E)} + \sigma_{\textrm{ionization}(E)}.
+\sigma(E)_{\textrm{tot}} = \sigma(E)_{\textrm{scatter}} + \sigma(E)_{\textrm{escitation}} + \sigma(E)_{\textrm{ionization}}.
 ``` 
+
+The factor of x2 in the expression for $K$ is meant to increase the overall collision rate to allow for null-collisions.
+
+Once $\tau$ is calculated, we can sample a specific time-step from an exponential distribution with time-constant $\tau$. This quantity, $\delta t$, will be the time-step by which we propagate forward in time.
