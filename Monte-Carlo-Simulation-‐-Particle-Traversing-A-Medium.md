@@ -52,3 +52,5 @@ The total cross section $\sigma_{\textrm{tot}(E)}$ is given by the sum of all po
 The factor of x2 in the expression for $K$ is meant to increase the overall collision rate to allow for null-collisions.
 
 Once $\tau$ is calculated, we can sample a specific time-step from an exponential distribution with time-constant $\tau$. This quantity, $\delta t$, will be the time-step by which we propagate forward in time.
+
+### Propagation and Collision Simulation
