@@ -38,6 +38,12 @@ To implement our simulation, we will make use of the "null-collision" Monte Carl
 Given an electron with an energy $E$, we need to calculate for how long it will move in one direction before undergoing a collision. This will be done probabilitiscally based on a calculated collision timescale $\tau$ given by the cross section, velocity, and particle density:
 
 ```math
-\tau = 2 \times \sigma_{\textrm{tot}} \times v \times n
+\tau = 2 \times \sigma_{\textrm{tot}(E)} \times v \times n.
 ```
 Where $\sigma_{\textrm{tot}}$ is the total cross section, $v$ is the velocity of the electron, $n$ the number density of the helium gas.
+
+The total cross section $\sigma_{\textrm{tot}(E)}$ is given by the sum of all possible interaction modes:
+
+```math
+\sigma_{\textrm{tot}(E)} = \sigma_{\textrm{scatter}(E)} + \sigma_{\textrm{escitation}(E)} + \sigma_{\textrm{ionization}(E)}.
+``` 
