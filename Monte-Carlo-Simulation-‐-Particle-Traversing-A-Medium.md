@@ -104,6 +104,27 @@ Once we have chosen the interaction mode, we update our simulation accordingly:
 
 ### Particle Class
 
+To make all this work, you want to have a simulation that builds most functionality within a "Particle" class. Your class should have the following characteristics:
+
+** Class Attributes**
+
+1. 3D position
+2. Kinetic energy
+3. 3D velocity (this and the item above need to always be self-consistent!) If you update one, you need to update the other.
+
+** Class Functions**
+
+1. An initialization function that sets the electron up at the origin (0,0,0) moving in a random direction with a user-defined initial energy.
+2. `def update(self, ...)` which is the main function responsible for updating the simulation step-by=step.
+3. `def scatter(self, ...)` implement a scattering event.
+4. `def excite(self, ...)` implement an excitation event.
+5. `def ionization(self, ...)` implement an ionization event.
+6. `def total_xsec(self, ...)` calculate the total cross section at a given energy
+7. `def choose_interaction(self, ...)` simulate which of the various interaction modes is occurring (using the null-collision method).
+8. `def update_position(self, dt, ...)` update the position of the electron based on the time-step dt.
+
+The items above are not an exhaustive list, but should help frame your class structure to guide the development of the simulation.
+
 ### Appendix: Random 3D Vector
 
 To generate a random 3D vector you can generate three random numbers drawn from a gaussian of mean 0 and spread 1:
