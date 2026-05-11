@@ -39,6 +39,8 @@ Given an electron with an energy $E$, we need to calculate for how long it will 
 
 ```math
 K = 2 \times \sigma(E)_{\textrm{tot}} \times v
+```
+```math
 \frac{1}{\tau} = K \times n.
 ```
 Where $\sigma_{\textrm{tot}}$ is the total cross section, $v$ is the velocity of the electron, $n$ the number density of the helium gas.
@@ -53,7 +55,7 @@ The factor of x2 in the expression for $K$ is meant to increase the overall coll
 
 Once $\tau$ is calculated, we can sample a specific time-step from an exponential distribution with time-constant $\tau$. This quantity, $\delta t$, will be the time-step by which we propagate forward in time.
 
-**Propagation and Collision Simulation**
+**Propagation**
 
 Next, we move the electron forward in time by the time interval $\delta t$. We need to update our position and velocity accordingly:
 
@@ -67,3 +69,18 @@ Next, we move the electron forward in time by the time interval $\delta t$. We n
 Where the magnitude of the velocity of the particle is given by the conversion of its total energy. This conversion can be done classically. For the electron to be relativistic in needs an energy that is a significant fraction of the electron's rest mass of $5 \times 10^{5}$ eV, but the electrons we are dealing with have kinetic energy of $\sim 10^2$ eV at most.
 
 Given the kinetic energy of the electron in eV, you can convert to Joules (1 eV = $1.6 \times 10^{-19}$ J) and then get the electron's velocity from $K = 1/2 m_e v^2$, with the mass of the electron $9.8 \times 10^{-28}$ grams (0.511 keV).
+
+**Collision Simulation**
+
+Simulating the collision is where the null-collision MC method is implemented. After stepping forward the electron, we pick an interaction mode via a random number draw choosing between the possible interaction modes proportionally to their relative probability. Given the term $K = 2 \times \sigma(E)_{\textrm{tot}} \times v$, we compute:
+
+```math
+p_{\textrm{scatter}} = \sigma(E)_{\textrm{scatter} \times v
+```
+```math
+p_{\textrm{ionization}} = \sigma(E)_{\textrm{ionization} \times v
+```
+```math
+p_{\textrm{excitation}} = \sigma(E)_{\textrm{excitation} \times v
+```
+By construction $p_{\textrm{scatter}} + p_{\textrm{ionization}} + p_{\textrm{excitation}} < 1$.
