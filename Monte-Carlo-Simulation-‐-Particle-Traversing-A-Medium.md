@@ -62,4 +62,4 @@ Next, we move the electron forward in time by the time interval $\delta t$. We n
 \vec{v}(t+\delta t) = \vec{v}(t) + \vec{a} \times \delta t
 ```
 
-Where the magnitude of the velocity of the particle is given by the conversion of its total energy. This conversion can be done classically. For the electron to be relativistic in needs an energy that is a significant fraction of the electron's rest mass of $5 \times 10^{5}$ eV, but the electrons we are dealing with have kinetic energy of $\sim10^2$eV at most.
+Where the magnitude of the velocity of the particle is given by the conversion of its total energy. This conversion can be done classically. For the electron to be relativistic in needs an energy that is a significant fraction of the electron's rest mass of $5 \times 10^{5}$ eV, but the electrons we are dealing with have kinetic energy of $\sim 10^2$ eV at most.
