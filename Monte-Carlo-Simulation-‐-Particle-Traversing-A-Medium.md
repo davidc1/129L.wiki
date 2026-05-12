@@ -102,17 +102,17 @@ Once we have chosen the interaction mode, we update our simulation accordingly:
 2. For an excitation interaction, we subtract from the electron's energy the energy level difference of the excitation.
 3. For an ionization interaction, we need to create a new - secondary - electron. We then need to update the energy and momenta of the two electrons. Given the primary electron's original energy ($E_i$), we subtract the ionization energy so that we have $E_f = E_i - 24.6$ eV). Finally, we split the energy between the two electrons randomly by simulating a random number $R$ in the range (0,1) and assigning $R \times E_f$ to the primary and $(1-R) \times E_f$ to the secondary. The primary electron continues along its original trajectory, while the secondary is generated propagating in a random direction.
 
-### Particle Class
+### Particle Class & Simulation Instructions
 
 To make all this work, you want to have a simulation that builds most functionality within a "Particle" class. Your class should have the following characteristics:
 
-** Class Attributes**
+**Class Attributes**
 
 1. 3D position
 2. Kinetic energy
 3. 3D velocity (this and the item above need to always be self-consistent!) If you update one, you need to update the other.
 
-** Class Functions**
+**Class Functions**
 
 1. An initialization function that sets the electron up at the origin (0,0,0) moving in a random direction with a user-defined initial energy.
 2. `def update(self, ...)` which is the main function responsible for updating the simulation step-by=step.
@@ -121,9 +121,13 @@ To make all this work, you want to have a simulation that builds most functional
 5. `def ionization(self, ...)` implement an ionization event.
 6. `def total_xsec(self, ...)` calculate the total cross section at a given energy
 7. `def choose_interaction(self, ...)` simulate which of the various interaction modes is occurring (using the null-collision method).
-8. `def update_position(self, dt, ...)` update the position of the electron based on the time-step dt.
+8. `def update_position(self, dt, ...)` update the position of the electron based on the time-step $\delta t$.
 
 The items above are not an exhaustive list, but should help frame your class structure to guide the development of the simulation.
+
+**XSEC Data**
+
+The scattering data to use for your simulation can be found in the repository: [OOP/GAS-SIM/eHexsec.txt](https://github.com/davidc1/129L/blob/main/OOP/GAS-SIM/eHexsec.txt)
 
 ### Appendix: Random 3D Vector
 
