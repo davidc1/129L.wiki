@@ -131,7 +131,7 @@ The scattering data to use for your simulation can be found in the repository: [
 
 **Simulation Settings**
 
-When running your simulation, assume a gas pressure of 1 atmosphere and 25 degrees Celsius. This should give a number density $n \sim 2.5 \times 10^{26}$ atom/${\textrm{m}}^3$.
+When running your simulation, assume a gas pressure of 1 atmosphere and 25 degrees Celsius. This should give a number density $n \sim 2.5 \times 10^{26}$ atoms / ${\textrm{m}}^3$.
 
 ### Appendix: Random 3D Vector
 
