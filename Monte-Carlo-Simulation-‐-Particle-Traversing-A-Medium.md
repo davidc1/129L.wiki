@@ -129,6 +129,10 @@ The items above are not an exhaustive list, but should help frame your class str
 
 The scattering data to use for your simulation can be found in the repository: [OOP/GAS-SIM/eHexsec.txt](https://github.com/davidc1/129L/blob/main/OOP/GAS-SIM/eHexsec.txt)
 
+**Simulation Settings**
+
+When running your simulation, assume a gas pressure of 1 atmosphere and 25 degrees Celsius. This should give a number density $n \sim 2.5 \times 10^{26}$ atom/m${}^3$.
+
 ### Appendix: Random 3D Vector
 
 To generate a random 3D vector you can generate three random numbers drawn from a gaussian of mean 0 and spread 1:
