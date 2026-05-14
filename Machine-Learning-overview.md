@@ -107,6 +107,7 @@ conda install numpy
 conda install matplotlib
 conda install jupyter
 conda install -c conda-forge xgboost
+conda install pandas
 conda install pytorch
 conda install torchvision
 conda install tensorflow
