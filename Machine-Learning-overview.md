@@ -115,3 +115,6 @@ conda install tensorflow
 
 Example where to find a public dataset for a BDT based classification:
 [MAGIC gamma-ray data](https://archive.ics.uci.edu/dataset/159/magic+gamma+telescope)
+
+Example Pi0 data from MicroBooNE neutrino detector
+[pi0_events.csv](http://hep.ucsb.edu/people/dcaratelli/images/pi0_events.csv)
