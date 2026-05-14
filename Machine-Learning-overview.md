@@ -111,3 +111,6 @@ conda install pytorch
 conda install torchvision
 conda install tensorflow
 ```
+
+Example where to find a public dataset for a BDT based classification:
+[MAGIC gamma-ray data](https://archive.ics.uci.edu/dataset/159/magic+gamma+telescope)
