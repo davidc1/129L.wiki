@@ -96,3 +96,18 @@ y_vals = -(model.coef_[0][0]*x_vals + model.intercept_[0]) / model.coef_[0][1]
 plt.plot(x_vals, y_vals)
 plt.show()
 ```
+
+### Python Conda environment
+
+```
+conda create -n aiml python=3.11
+conda activate aiml
+conda install scipy
+conda install numpy
+conda install matplotlib
+conda install jupyter
+conda install -c conda-forge xgboost
+conda install pytorch
+conda install torchvision
+conda install tensorflow
+```
