@@ -118,3 +118,4 @@ Example where to find a public dataset for a BDT based classification:
 
 Example Pi0 data from MicroBooNE neutrino detector
 [pi0_events.csv](http://hep.ucsb.edu/people/dcaratelli/images/pi0_events.csv)
+[Pi0 data variable description](https://github.com/davidc1/129L/wiki/Data-Analysis-%E2%80%90-Boosted-Decision-Trees)
